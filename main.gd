@@ -1,48 +1,4 @@
 extends Node2D
-## Shadow Paws - kucing bayangan mengumpulkan tulang ikan di kuburan,
-## sambil menghindari hantu berjubah merah.
-## Kontrol: Panah / WASD, atau tahan klik / sentuh layar untuk bergerak.
-
-const W := 480.0
-const H := 900.0
-const HUD_H := 60.0
-
-# --- Ukuran frame pada spritesheet ---
-const PLAYER_FRAME := Vector2(96, 93)    # 4 kolom x 8 baris
-const ENEMY_FRAME := Vector2(106, 144)   # 4 kolom x 4 baris
-const PLAYER_SCALE := 0.95
-const ENEMY_SCALE := 0.42
-const COIN_W := 44.0
-
-# --- Baris animasi pada spritesheet ---
-const P_ROW_DOWN := 4
-const P_ROW_UP := 5
-const P_ROW_RIGHT := 1
-const P_ROW_LEFT := 3
-const E_ROW_DOWN := 0
-const E_ROW_LEFT := 1
-const E_ROW_RIGHT := 2
-const E_ROW_UP := 3
-
-# --- Gameplay ---
-const PLAYER_R := 15.0
-const COIN_R := 20.0
-const ENEMY_R := 17.0
-const SPEED := 230.0
-const START_ENEMIES := 3
-const MAX_ENEMIES := 10
-const START_COINS := 4
-
-enum State { TITLE, PLAY, OVER }
-
-var tex_bg: Texture2D = preload("res://assets/background.png")
-var tex_player: Texture2D = preload("res://assets/player_sheet.png")
-var tex_enemy: Texture2D = preload("res://assets/entity_sheet.png")
-var tex_coin: Texture2D = preload("res://assets/fish_bone.png")
-
-var state := State.TITLE
-var player_pos := Vector2(W / 2.0, H * 0.7)
-var player_row := P_ROW_DOWN
 ## Shadow Paws 2.0
 ## Kucing bayangan mengumpulkan tulang ikan di 10 level, menghindari musuh.
 ## Menu utama, pengaturan suara, kredit, level 1-10, musik, dan efek suara.
